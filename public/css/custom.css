@@ -1,0 +1,67 @@
+/* Variables CSS para paleta de colores corporativa */
+:root {
+    --primary-color: #2b574a;   /* Verde Oscuro Corporativo */
+    --secondary-color: #e8f0ec; /* Verde Claro de Fondo */
+    --accent-color: #d4af37;    /* Dorado para precios y destaques */
+    --dark-text: #2c3e50;       /* Gris oscuro para textos principales */
+    --light-bg: #f8f9fa;        /* Fondo gris claro */
+}
+
+body {
+    background-color: var(--light-bg);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--dark-text);
+}
+
+/* Tarjetas de productos en la Galería */
+.product-card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #ffffff;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.product-card .card-img-top {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    height: 200px;
+    object-fit: cover;
+    background-color: var(--secondary-color);
+}
+
+/* Badge de Categoría */
+.badge-category {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+/* Botones personalizados */
+.btn-custom-primary {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    border: none;
+    transition: background-color 0.2s;
+}
+
+.btn-custom-primary:hover {
+    background-color: #1e3f35;
+    color: #ffffff;
+}
+
+/* Estilos de Precios */
+.product-price {
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 1.4rem;
+}
